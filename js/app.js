@@ -412,14 +412,14 @@ function renderCertificate(section) {
       <button class="modal-close" id="modal-close">✕</button>
       <div id="certificate-wrap">
         <div class="certificate">
-          <div class="cwatermark"><img src="assets/brand-orb.png" alt=""/></div>
+          <div class="cwatermark"><img src="assets/brand-orb.jpg" alt=""/></div>
           <div class="border-frame"></div>
           <div class="corner tl"></div><div class="corner tr"></div>
           <div class="corner bl"></div><div class="corner br"></div>
           <div class="cert-inner">
             <div class="cert-top">
-              <img class="uni-logo" src="assets/university-logo.jpeg" alt="Invertis University Bareilly logo" />
-              <div class="cert-orb"><img src="assets/brand-orb.png" alt=""/></div>
+              <img class="uni-logo" src="assets/university-logo.png" alt="Invertis University Bareilly logo" />
+              <div class="cert-orb"><img src="assets/brand-orb.jpg" alt=""/></div>
             </div>
             <div class="cert-inst">INVERTIS UNIVERSITY, BAREILLY</div>
             <div class="cert-lab">MS Office Lab</div>

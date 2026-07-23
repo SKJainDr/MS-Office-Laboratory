@@ -33,8 +33,8 @@ No build tools, no installs, no server required — it's a plain static site (HT
    css/style.css
    js/data.js
    js/app.js
-   assets/university-logo.jpeg
-   assets/brand-orb.png
+   assets/university-logo.png
+   assets/brand-orb.jpg
    README.md
    ```
    Easiest way: on the repo page, click **Add file → Upload files**, drag the whole folder in, and commit.
