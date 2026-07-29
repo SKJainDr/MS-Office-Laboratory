@@ -1,7 +1,7 @@
 # MS Office Lab Quest 🎮
 ### Invertis University, Bareilly — MS Office Lab (Course VOI001)
 
-An interactive, game-style learning app that teaches and tests **MS Word, MS Excel & MS PowerPoint** — built directly from the VOI001 *Introduction of MS-Office* syllabus. Students play through 10 sections (70 tasks total), earn points, and unlock a printable, signable certificate for every section they finish with a perfect score.
+An interactive, game-style learning app that teaches and tests **MS Word, MS Excel & MS PowerPoint** — built directly from the VOI001 *Introduction of MS-Office* syllabus. Students play through 14 sections (100 tasks total), earn points, and unlock a printable, signable certificate for every section they finish with a perfect score.
 
 No build tools, no installs, no server required — it's a plain static site (HTML/CSS/JS) that runs entirely in the browser.
 
